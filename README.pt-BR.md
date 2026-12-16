@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/header.jpg" alt="Wesley Pimentel, UI Designer sênior com front-end" width="100%">
+
 # Wesley Pimentel
 
 **UI Designer sênior com front-end**
@@ -7,17 +9,21 @@ UX aplicada à interface · Desenvolvedor Web · WordPress · Agentes de IA
 
 [Portfólio](https://wesleypimentel.com.br) · [Blog](https://wesleypimentel.com.br/blog/) · [Links](https://wesleypimentel.com.br/links/) · [LinkedIn](https://www.linkedin.com/in/wesleyfpimentel) · [Currículo (PDF)](https://wesleypimentel.com.br/wp-content/uploads/wesley-links/cv/cv-wesley-pimentel-pt.pdf)
 
-[English](README.md) · [Português](README.pt-BR.md)
+🇺🇸 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md)
 
 </div>
 
 ---
 
-UX/UI Designer e desenvolvedor front-end com **mais de 20 anos de vivência em Web** e experiência profissional desde 2009, entregando sites e produtos digitais de ponta a ponta: planejamento, arquitetura da informação, design de interface, desenvolvimento, publicação, manutenção e evolução.
+UX/UI Designer e desenvolvedor front-end com **mais de 20 anos de vivência em Web** e experiência profissional desde 2009, entregando sites e produtos digitais de ponta a ponta, com visão de produto e regras de negócio: planejamento, arquitetura da informação, design de interface, desenvolvimento, publicação, manutenção e evolução.
 
 Forte em **UI Design, UX Design, Web Design, HTML, CSS, JavaScript, PHP e WordPress**, incluindo temas e plugins customizados, **MySQL/MariaDB e SQL, REST APIs e JSON**, com foco em performance, SEO técnico e acessibilidade aplicada.
 
 Baseado em Guarulhos, São Paulo, Brasil (GMT-3), trabalhando remotamente. Inglês B2: leitura, escrita e escuta avançadas, fala funcional.
+
+## Visão de produto
+
+Eu não construo páginas soltas. Eu penso em produto: regras de negócio, jornada do usuário, dados, permissões, manutenção, escalabilidade e evolução desde a primeira decisão. Essa visão de produto, entre o generalista e o especialista, é o que transforma um site em um sistema que continua funcionando e crescendo.
 
 ## O que eu construo
 
@@ -59,9 +65,9 @@ Uso prático com apoio de IA, sem afirmar domínio ou senioridade nessas stacks.
 
 ## Idiomas
 
-- Português: nativo
-- Inglês B2: leitura, escrita e escuta avançadas; fala funcional
-- Espanhol: básico
+- 🇧🇷 Português: nativo
+- 🇺🇸 Inglês B2: leitura, escrita e escuta avançadas; fala funcional
+- 🇪🇸 Espanhol: básico
 
 ---
 
