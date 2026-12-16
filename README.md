@@ -4,8 +4,8 @@
 
 # Wesley Pimentel
 
-**Senior UI Designer and Front-end Developer**
-UX applied to interface · Web Developer · WordPress · AI agents
+**Senior UI/UX Designer and Full-stack Web Developer**
+Front-end emphasis · UX applied to interface · WordPress · AI agents
 
 [Portfolio](https://wesleypimentel.com.br) · [Blog](https://wesleypimentel.com.br/blog/) · [Links](https://wesleypimentel.com.br/links/en/) · [LinkedIn](https://www.linkedin.com/in/wesleyfpimentel) · [CV (PDF)](https://wesleypimentel.com.br/wp-content/uploads/wesley-links/cv/cv-wesley-pimentel-en.pdf)
 
@@ -20,10 +20,6 @@ UI/UX Designer and Front-end Developer with **20+ years living and working on th
 Strong in **UI Design, UX Design, Web Design, HTML, CSS, JavaScript, PHP and WordPress**, including custom themes and plugins, **MySQL/MariaDB and SQL, REST APIs and JSON**, with a focus on performance, technical SEO and applied accessibility.
 
 Based in Guarulhos, São Paulo, Brazil (GMT-3), working remotely. English B2: advanced reading, writing and listening, functional speaking.
-
-## Product vision
-
-I do not build loose pages. I think in product: business rules, user journey, data, permissions, maintenance, scalability and evolution from the first decision. That product-minded view, between generalist vision and specialist execution, is what turns a website into a system that keeps working and growing.
 
 ## What I build
 
@@ -41,6 +37,10 @@ My rule for AI work is short: **the agent decides, the tool executes, I authoriz
 `HTML` `CSS` `JavaScript` `PHP` `WordPress` `MySQL / MariaDB` `SQL`
 `REST APIs` `JSON` `MCP` `AI Agents` `Git` `GitHub`
 `Performance` `Technical SEO` `Applied Accessibility`
+
+## Product vision
+
+I do not build loose pages. I think in product: business rules, user journey, data, permissions, maintenance, scalability and evolution from the first decision. That product-minded view, between generalist vision and specialist execution, is what turns a website into a system that keeps working and growing.
 
 ## Currently evolving
 

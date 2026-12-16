@@ -4,8 +4,8 @@
 
 # Wesley Pimentel
 
-**UI Designer sênior com front-end**
-UX aplicada à interface · Desenvolvedor Web · WordPress · Agentes de IA
+**UI/UX Designer e Desenvolvedor Web Full-stack**
+Ênfase em front-end · UX aplicada à interface · WordPress · Agentes de IA
 
 [Portfólio](https://wesleypimentel.com.br) · [Blog](https://wesleypimentel.com.br/blog/) · [Links](https://wesleypimentel.com.br/links/) · [LinkedIn](https://www.linkedin.com/in/wesleyfpimentel) · [Currículo (PDF)](https://wesleypimentel.com.br/wp-content/uploads/wesley-links/cv/cv-wesley-pimentel-pt.pdf)
 
@@ -20,10 +20,6 @@ UX/UI Designer e desenvolvedor front-end com **mais de 20 anos de vivência em W
 Forte em **UI Design, UX Design, Web Design, HTML, CSS, JavaScript, PHP e WordPress**, incluindo temas e plugins customizados, **MySQL/MariaDB e SQL, REST APIs e JSON**, com foco em performance, SEO técnico e acessibilidade aplicada.
 
 Baseado em Guarulhos, São Paulo, Brasil (GMT-3), trabalhando remotamente. Inglês B2: leitura, escrita e escuta avançadas, fala funcional.
-
-## Visão de produto
-
-Eu não construo páginas soltas. Eu penso em produto: regras de negócio, jornada do usuário, dados, permissões, manutenção, escalabilidade e evolução desde a primeira decisão. Essa visão de produto, entre o generalista e o especialista, é o que transforma um site em um sistema que continua funcionando e crescendo.
 
 ## O que eu construo
 
@@ -41,6 +37,10 @@ Minha regra para trabalho com IA é curta: **o agente decide, a ferramenta execu
 `HTML` `CSS` `JavaScript` `PHP` `WordPress` `MySQL / MariaDB` `SQL`
 `REST APIs` `JSON` `MCP` `Agentes de IA` `Git` `GitHub`
 `Performance` `SEO Técnico` `Acessibilidade Aplicada`
+
+## Visão de produto
+
+Eu não construo páginas soltas. Eu penso em produto: regras de negócio, jornada do usuário, dados, permissões, manutenção, escalabilidade e evolução desde a primeira decisão. Essa visão de produto, entre o generalista e o especialista, é o que transforma um site em um sistema que continua funcionando e crescendo.
 
 ## Em evolução
 
